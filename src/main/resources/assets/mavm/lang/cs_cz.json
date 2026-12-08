@@ -1,0 +1,14 @@
+{
+  "mavapi.mod.mavm": "MAVM",
+
+  "mavapi.variant.mavm.lucia": "Lucia",
+  "mavapi.variant.mavm.wilder": "Divočejší",
+  "mavapi.variant.mavm.golden": "Zlatá",
+  "mavapi.variant.mavm.green": "Zelená",
+  "mavapi.variant.mavm.skulk": "Plnit se",
+  "mavapi.variant.mavm.black": "Černá",
+  "mavapi.variant.mavm.red": "Červená",
+  "mavapi.variant.mavm.glowxolotl": "Zářící xolotl",
+  "mavapi.variant.mavm.white": "Bílá",
+  "mavapi.variant.mavm.cyanide": "Kyanid"
+}
