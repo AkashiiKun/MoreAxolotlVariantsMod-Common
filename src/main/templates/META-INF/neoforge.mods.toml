@@ -16,7 +16,7 @@ logoFile = "icon.png"
 [["dependencies.${mod_id}"]]
 modId = "neoforge"
 mandatory = true
-versionRange = "${loaderVersion}"
+versionRange = "[${loaderVersion},)"
 ordering = "NONE"
 side = "BOTH"
 

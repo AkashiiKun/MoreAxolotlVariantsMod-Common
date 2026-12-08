@@ -22,9 +22,9 @@ stonecutter {
                 version("$name-$loader", mcVersion)
             }
         }
-        mc("26.3", loaders = listOf("fabric")) //, "neoforge"
-//        mc("26.2", loaders = listOf("fabric", "neoforge"))
-//        mc("26.1", loaders = listOf("fabric", "neoforge"))
+        mc("26.3", loaders = listOf("fabric", "neoforge"))
+        mc("26.2", loaders = listOf("fabric", "neoforge"))
+        mc("26.1", loaders = listOf("fabric", "neoforge"))
 //        mc("1.21.11", loaders = listOf("fabric", "neoforge"))
 //        mc("1.21.10", loaders = listOf("fabric", "neoforge"))
 //        mc("1.21.8", loaders = listOf("fabric", "neoforge"))
